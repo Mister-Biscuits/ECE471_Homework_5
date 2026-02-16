@@ -18,16 +18,22 @@ void main(void) {
     //5 LED PINS set to output and turned off
     TRISDbits.RD0 = 0;
     TRISDbits.RD1 = 0;
-    TRISDbits.RD2 = 0; 
+    TRISDbits.RD2 = 0;
+    TRISDbits.RD3 = 0;
+    TRISCbits.RC4 = 0;
     
     PORTDbits.RD0 = 0;
     PORTDbits.RD1 = 0;
     PORTDbits.RD2 = 0;
+    PORTDbits.RD3 = 0;
+    PORTCbits.RC4 = 0;
     
-    //Debug
+    /*//Debug
     PORTDbits.RD0 = 1;
     PORTDbits.RD1 = 1;
     PORTDbits.RD2 = 1;
+     */
+    
     //Configure ADC
     TRISAbits.RA1 = 1; //Make input
     ANSEL0 = 0x02; //Set ANalog 1 to ADC input
@@ -56,43 +62,43 @@ void main(void) {
             PORTDbits.RD0 = 1;
             PORTDbits.RD1 = 1;
             PORTDbits.RD2 = 1;
-            //PORTDbits.RD3 = 1;
-            //PORTDbits.RD4 = 1;
+            PORTDbits.RD3 = 1;
+            PORTCbits.RC4 = 1;
         }
-        else if(adc_read >= 0x035e){     // >= 3V (approximately 153 in ADRESH)
+        else if(adc_read >= 0x0350){     // >= 3V (approximately 153 in ADRESH)
             PORTDbits.RD0 = 1;
             PORTDbits.RD1 = 1;
             PORTDbits.RD2 = 1;
-            //PORTDbits.RD3 = 1;
-            //PORTDbits.RD4 = 0;
+            PORTDbits.RD3 = 1;
+            PORTCbits.RC4 = 0;
         }
         else if(adc_read >= 0x0288){     // >= 2V (approximately 102 in ADRESH)
             PORTDbits.RD0 = 1;
             PORTDbits.RD1 = 1;
             PORTDbits.RD2 = 1;
-            //PORTDbits.RD3 = 0;
-            //PORTDbits.RD4 = 0;
+            PORTDbits.RD3 = 0;
+            PORTCbits.RC4 = 0;
         }
         else if(adc_read >= 0x01b3){      // >= 1V (approximately 51 in ADRESH)
             PORTDbits.RD0 = 1;
             PORTDbits.RD1 = 1;
             PORTDbits.RD2 = 0;
-            //PORTDbits.RD3 = 0;
-            //PORTDbits.RD4 = 0;
+            PORTDbits.RD3 = 0;
+            PORTCbits.RC4 = 0;
         }
         else if(adc_read >= 0xd9){      // >= 0.5V (approximately 26 in ADRESH) 
             PORTDbits.RD0 = 1;
             PORTDbits.RD1 = 0;
             PORTDbits.RD2 = 0;
-            //PORTDbits.RD3 = 0;
-            //PORTDbits.RD4 = 0;
+            PORTDbits.RD3 = 0;
+            PORTCbits.RC4 = 0;
         }
         else{                        // < 0.5V
             PORTDbits.RD0 = 0;
             PORTDbits.RD1 = 0;
             PORTDbits.RD2 = 0;
-            //PORTDbits.RD3 = 0;
-            //PORTDbits.RD4 = 0;
+            PORTDbits.RD3 = 0;
+            PORTCbits.RC4 = 0;
         }
     }
 }

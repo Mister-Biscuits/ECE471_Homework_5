@@ -3,68 +3,126 @@
 [d edition pro ]
 [d chip 18F4331 ]
 [d frameptr 4065 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\__lldiv.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\__lldiv.c
 [v ___lldiv __lldiv `(ul  1 e 4 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\aldiv.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\aldiv.c
 [v ___aldiv __aldiv `(l  1 e 4 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\almod.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\almod.c
 [v ___almod __almod `(l  1 e 4 0 ]
-"9 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\aodiv.c
+"9 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\aodiv.c
 [v ___aodiv __aodiv `(o  1 e 8 0 ]
-"9 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\aomod.c
+"9 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\aomod.c
 [v ___aomod __aomod `(o  1 e 8 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\atdiv.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\atdiv.c
 [v ___atdiv __atdiv `(m  1 e 3 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\atmod.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\atmod.c
 [v ___atmod __atmod `(m  1 e 3 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\awdiv.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\awdiv.c
 [v ___awdiv __awdiv `(i  1 e 2 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\awmod.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\awmod.c
 [v ___awmod __awmod `(i  1 e 2 0 ]
-"4 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\fleq.c
+"4 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\fleq.c
 [v ___fleq __fleq `(b  1 e 0 0 ]
-"62 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\float.c
+"62 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\float.c
 [v ___ftpack __ftpack `(f  1 e 4 0 ]
-"86 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\ftadd.c
+"86 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\ftadd.c
 [v ___ftadd __ftadd `(f  1 e 4 0 ]
-"54 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\ftdiv.c
+"54 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\ftdiv.c
 [v ___ftdiv __ftdiv `(f  1 e 4 0 ]
-"62 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\ftmul.c
+"62 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\ftmul.c
 [v ___ftmul __ftmul `(f  1 e 4 0 ]
-"19 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\ftsub.c
+"19 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\ftsub.c
 [v ___ftsub __ftsub `(f  1 e 4 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\llmod.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\llmod.c
 [v ___llmod __llmod `(ul  1 e 4 0 ]
-"9 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\lodiv.c
+"9 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\lodiv.c
 [v ___lodiv __lodiv `(uo  1 e 8 0 ]
-"9 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\lomod.c
+"9 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\lomod.c
 [v ___lomod __lomod `(uo  1 e 8 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\ltdiv.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\ltdiv.c
 [v ___ltdiv __ltdiv `(um  1 e 3 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\ltmod.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\ltmod.c
 [v ___ltmod __ltmod `(um  1 e 3 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\lwdiv.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\lwdiv.c
 [v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
-"7 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\lwmod.c
+"7 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\lwmod.c
 [v ___lwmod __lwmod `(ui  1 e 2 0 ]
-"10 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\sprcadd.c
+"10 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\sprcadd.c
 [v ___fladd __fladd `(d  1 e 4 0 ]
 "245
 [v ___flsub __flsub `(d  1 e 4 0 ]
-"11 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\sprcdiv.c
+"11 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\sprcdiv.c
 [v ___fldiv __fldiv `(d  1 e 4 0 ]
-"8 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\sprcmul.c
+"8 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\sprcmul.c
 [v ___flmul __flmul `(d  1 e 4 0 ]
-"15 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\Umul16.c
+"15 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\Umul16.c
 [v ___wmul __wmul `(ui  1 e 2 0 ]
-"15 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\Umul24.c
+"15 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\Umul24.c
 [v ___tmul __tmul `(um  1 e 3 0 ]
-"15 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\Umul32.c
+"15 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\Umul32.c
 [v ___lmul __lmul `(ul  1 e 4 0 ]
-"91 E:\MPXLab\XC8 Compiler\pic\sources\c99\common\Umul64.c
+"91 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\XC8 Compiler\pic\sources\c99\common\Umul64.c
 [v ___omul __omul `(uo  1 e 8 0 ]
-"17 E:\School\ECE_471_Embedded\Homeworks\Homework 5\Homework_5_ad.X\main.c
+"17 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\Homeworks\ECE471_Homework_5\Homework_5_ad.X\main.c
 [v _main main `(v  1 e 1 0 ]
+[s S73 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 RC3 1 0 :1:3 
+`uc 1 RC4 1 0 :1:4 
+`uc 1 RC5 1 0 :1:5 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+"1337 C:/Users/schop/OneDrive/Documents/School/ECE471_embedded/MPLAB_X_IDE/packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\pic\include\proc/pic18f4331.h
+[s S141 . 1 `uc 1 T1OSO 1 0 :1:0 
+`uc 1 T1OSI 1 0 :1:1 
+`uc 1 CCP1 1 0 :1:2 
+`uc 1 INT0 1 0 :1:3 
+`uc 1 INT1 1 0 :1:4 
+`uc 1 INT2 1 0 :1:5 
+`uc 1 TX 1 0 :1:6 
+`uc 1 RX 1 0 :1:7 
+]
+[s S150 . 1 `uc 1 T13CKI 1 0 :1:0 
+`uc 1 CCP2 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 T0CKI 1 0 :1:3 
+`uc 1 SDA 1 0 :1:4 
+`uc 1 SCK 1 0 :1:5 
+`uc 1 CK 1 0 :1:6 
+`uc 1 DT 1 0 :1:7 
+]
+[s S159 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 NOT_FLTA 1 0 :1:1 
+]
+[s S162 . 1 `uc 1 . 1 0 :2:0 
+`uc 1 NOT_FLTB 1 0 :1:2 
+]
+[s S165 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 NOT_SS 1 0 :1:6 
+]
+[s S168 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 nFLTA 1 0 :1:1 
+`uc 1 nFLTB 1 0 :1:2 
+`uc 1 T5CKI 1 0 :1:3 
+`uc 1 SDI 1 0 :1:4 
+`uc 1 SCL 1 0 :1:5 
+`uc 1 nSS 1 0 :1:6 
+`uc 1 SDO 1 0 :1:7 
+]
+[s S177 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 FLTA 1 0 :1:1 
+`uc 1 FLTB 1 0 :1:2 
+`uc 1 . 1 0 :3:3 
+`uc 1 SS 1 0 :1:6 
+]
+[s S183 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 PA2 1 0 :1:1 
+`uc 1 PA1 1 0 :1:2 
+]
+[u S187 . 1 `S73 1 . 1 0 `S141 1 . 1 0 `S150 1 . 1 0 `S159 1 . 1 0 `S162 1 . 1 0 `S165 1 . 1 0 `S168 1 . 1 0 `S177 1 . 1 0 `S183 1 . 1 0 ]
+[v _PORTCbits PORTCbits `VES187  1 e 1 @3970 ]
 [s S33 . 1 `uc 1 RD0 1 0 :1:0 
 `uc 1 RD1 1 0 :1:1 
 `uc 1 RD2 1 0 :1:2 
@@ -74,13 +132,13 @@
 `uc 1 RD6 1 0 :1:6 
 `uc 1 RD7 1 0 :1:7 
 ]
-"1553 E:/MPXLab/IDE/packs/Microchip/PIC18Fxxxx_DFP/1.7.171/xc8\pic\include\proc/pic18f4331.h
-[s S73 . 1 `uc 1 . 1 0 :7:0 
+"1553
+[s S113 . 1 `uc 1 . 1 0 :7:0 
 `uc 1 SS2 1 0 :1:7 
 ]
-[u S76 . 1 `S33 1 . 1 0 `S73 1 . 1 0 ]
-[v _PORTDbits PORTDbits `VES76  1 e 1 @3971 ]
-[s S92 . 1 `uc 1 TRISA0 1 0 :1:0 
+[u S116 . 1 `S33 1 . 1 0 `S113 1 . 1 0 ]
+[v _PORTDbits PORTDbits `VES116  1 e 1 @3971 ]
+[s S253 . 1 `uc 1 TRISA0 1 0 :1:0 
 `uc 1 TRISA1 1 0 :1:1 
 `uc 1 TRISA2 1 0 :1:2 
 `uc 1 TRISA3 1 0 :1:3 
@@ -90,7 +148,7 @@
 `uc 1 TRISA7 1 0 :1:7 
 ]
 "2303
-[s S101 . 1 `uc 1 RA0 1 0 :1:0 
+[s S262 . 1 `uc 1 RA0 1 0 :1:0 
 `uc 1 RA1 1 0 :1:1 
 `uc 1 RA2 1 0 :1:2 
 `uc 1 RA3 1 0 :1:3 
@@ -99,8 +157,20 @@
 `uc 1 RA6 1 0 :1:6 
 `uc 1 RA7 1 0 :1:7 
 ]
-[u S110 . 1 `S92 1 . 1 0 `S101 1 . 1 0 ]
-[v _TRISAbits TRISAbits `VES110  1 e 1 @3986 ]
+[u S271 . 1 `S253 1 . 1 0 `S262 1 . 1 0 ]
+[v _TRISAbits TRISAbits `VES271  1 e 1 @3986 ]
+[s S64 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 TRISC3 1 0 :1:3 
+`uc 1 TRISC4 1 0 :1:4 
+`uc 1 TRISC5 1 0 :1:5 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"2747
+[u S82 . 1 `S64 1 . 1 0 `S73 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES82  1 e 1 @3988 ]
 [s S24 . 1 `uc 1 TRISD0 1 0 :1:0 
 `uc 1 TRISD1 1 0 :1:1 
 `uc 1 TRISD2 1 0 :1:2 
@@ -123,46 +193,46 @@
 [v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
 "5604
 [v _ADCON0 ADCON0 `VEuc  1 e 1 @4034 ]
-[s S143 . 1 `uc 1 . 1 0 :1:0 
+[s S304 . 1 `uc 1 . 1 0 :1:0 
 `uc 1 GO_NOT_DONE 1 0 :1:1 
 ]
 "5648
-[s S146 . 1 `uc 1 ADON 1 0 :1:0 
+[s S307 . 1 `uc 1 ADON 1 0 :1:0 
 `uc 1 GO_nDONE 1 0 :1:1 
 `uc 1 ACMOD 1 0 :2:2 
 `uc 1 ACSCH 1 0 :1:4 
 `uc 1 ACONV 1 0 :1:5 
 ]
-[s S152 . 1 `uc 1 . 1 0 :1:0 
+[s S313 . 1 `uc 1 . 1 0 :1:0 
 `uc 1 GO_DONE 1 0 :1:1 
 `uc 1 ACMOD0 1 0 :1:2 
 `uc 1 ACMOD1 1 0 :1:3 
 ]
-[s S157 . 1 `uc 1 . 1 0 :1:0 
+[s S318 . 1 `uc 1 . 1 0 :1:0 
 `uc 1 DONE 1 0 :1:1 
 ]
-[s S160 . 1 `uc 1 . 1 0 :1:0 
+[s S321 . 1 `uc 1 . 1 0 :1:0 
 `uc 1 GO 1 0 :1:1 
 ]
-[s S163 . 1 `uc 1 . 1 0 :1:0 
+[s S324 . 1 `uc 1 . 1 0 :1:0 
 `uc 1 NOT_DONE 1 0 :1:1 
 ]
-[s S166 . 1 `uc 1 . 1 0 :1:0 
+[s S327 . 1 `uc 1 . 1 0 :1:0 
 `uc 1 nDONE 1 0 :1:1 
 ]
-[s S169 . 1 `uc 1 . 1 0 :1:0 
+[s S330 . 1 `uc 1 . 1 0 :1:0 
 `uc 1 GODONE 1 0 :1:1 
 ]
-[u S172 . 1 `S143 1 . 1 0 `S146 1 . 1 0 `S152 1 . 1 0 `S157 1 . 1 0 `S160 1 . 1 0 `S163 1 . 1 0 `S166 1 . 1 0 `S169 1 . 1 0 ]
-[v _ADCON0bits ADCON0bits `VES172  1 e 1 @4034 ]
+[u S333 . 1 `S304 1 . 1 0 `S307 1 . 1 0 `S313 1 . 1 0 `S318 1 . 1 0 `S321 1 . 1 0 `S324 1 . 1 0 `S327 1 . 1 0 `S330 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES333  1 e 1 @4034 ]
 "5730
 [v _ADRESL ADRESL `VEuc  1 e 1 @4035 ]
 "5737
 [v _ADRESH ADRESH `VEuc  1 e 1 @4036 ]
-"17 E:\School\ECE_471_Embedded\Homeworks\Homework 5\Homework_5_ad.X\main.c
+"17 C:\Users\schop\OneDrive\Documents\School\ECE471_embedded\Homeworks\ECE471_Homework_5\Homework_5_ad.X\main.c
 [v _main main `(v  1 e 1 0 ]
 {
-"50
+"56
 [v main@adc_read adc_read `i  1 a 2 2 ]
-"98
+"104
 } 0
